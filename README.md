@@ -77,9 +77,9 @@ I combine experience in data engineering, public health informatics, and softwar
 - GitHub: https://github.com/winifrednnaji
 - Instagram (`@winease_network`): https://www.instagram.com/winease_network/
 - LinkedIn: `https://www.linkedin.com/in/winifred-nnaji-621406158/`
-- Email: `winierednnajigmail.com`
+- Email: `winiefrednnajigmail.com`
 
 ---
 
 ## ⚡ Fun Fact
-I can go from debugging SQL queries and backend endpoints to crafting cold-pressed juices, crochet-and-upcycled bags, and evidence-backed nutrition tips—all on Linux. 🌸
+I love knowing how things work from the ground up—whether that’s writing clean logic from scratch, optimizing a database query, or translating nutrition science into practical daily habits. 🌸
