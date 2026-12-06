@@ -4,7 +4,7 @@
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=FF80AB&width=680&lines=Software+%26+Data+Engineer;Java+%7C+Python+%7C+SQL+%7C+MongoDB;Spring+Boot+%7C+FastAPI+%7C+React;Data+Analytics+%7C+HealthTech+%7C+Nutrition;Builder+%40+Semicolon+Africa+%26+WinEase)
 
-🚀 Software & Data Engineer | HealthTech & Nutrition Builder | Data Analytics Learner
+🚀 Software & Data Engineer | HealthTech & Nutrition Builder | Data Analytics Tutor
 
 💡 Bridging data, software engineering, and health & wellness to build practical, high-impact systems  
 🌍 Based in Lagos, Nigeria  
