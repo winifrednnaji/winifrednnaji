@@ -76,8 +76,8 @@ I combine experience in data engineering, public health informatics, and softwar
 
 - GitHub: https://github.com/winifrednnaji
 - Instagram (`@winease_network`): https://www.instagram.com/winease_network/
-- LinkedIn: `[Add your LinkedIn URL]`
-- Email: `[Add your preferred email]`
+- LinkedIn: `https://www.linkedin.com/in/winifred-nnaji-621406158/`
+- Email: `winierednnajigmail.com`
 
 ---
 
